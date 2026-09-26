@@ -7,22 +7,37 @@ import ambulance3 from "./assets/ambulance3.jpg";
 const StructuredData = () => {
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
+    "@type": "LocalBusiness",
+
     "name": "Munshi Ji Ambulance Service",
-    "description": "24/7 Emergency ground ambulance service for patient transport across India",
-    "url": "https://ambulace-services.vercel.app/",
-    "telephone": "+917906131694",
-    "areaServed": "IN",
-    "availableService": {
-      "@type": "MedicalProcedure",
-      "name": "Emergency Patient Transport"
+
+    "description":
+      "24/7 ground ambulance and patient transport service across India.",
+
+    "url":
+      "https://ambulance-moradabad.vercel.app/",
+
+    "telephone": [
+      "+917906131694",
+      "+919837510011"
+    ],
+
+    "areaServed": {
+      "@type": "Country",
+      "name": "India"
     },
-    "serviceType": "Emergency Ambulance Service",
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": "IN"
-    },
-    "openingHours": "24/7"
+
+    "serviceType": [
+      "Emergency Ambulance Service",
+      "Ground Ambulance Service",
+      "Patient Transport"
+    ],
+
+    "openingHours": "Mo-Su 00:00-23:59",
+
+    "priceRange": "₹₹",
+
+    "sameAs": []
   };
 
   return (
@@ -363,13 +378,29 @@ export default function App() {
               >
                 <img
                   src={img}
-                  alt={`Ambulance ${i + 1}`}
+                  alt={`Munshi Ji Ambulance Service ${i + 1} - 24/7 Ground Ambulance`}
                   className="w-72 h-44 sm:w-80 sm:h-48 object-cover rounded-xl shadow-lg transition-all duration-500 group-hover:scale-110 group-hover:shadow-2xl"
                 />
                 <div className="absolute inset-0 bg-red-600 opacity-0 group-hover:opacity-10 rounded-xl transition-opacity duration-300"></div>
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Moradabad SEO Section */}
+      <section className="max-w-5xl mx-auto px-4 py-12 relative z-10">
+        <div className="bg-white rounded-2xl shadow-lg p-6 md:p-10 border border-red-100">
+          <h2 className="text-3xl font-bold text-gray-800 mb-4">
+            Ambulance Service in Moradabad
+          </h2>
+
+          <p className="text-gray-700 leading-relaxed">
+            Munshi Ji Ambulance Service provides ground ambulance and
+            patient transportation services from Moradabad to hospitals
+            and destinations across India. Our service is available
+            24/7 for patient transportation and emergency requirements.
+          </p>
         </div>
       </section>
 

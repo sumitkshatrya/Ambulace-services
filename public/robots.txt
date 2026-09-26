@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://munshi-ji-ambulances-services.netlify.app/sitemap.xml
+
+Sitemap: https://ambulance-moradabad.vercel.app/sitemap.xml
