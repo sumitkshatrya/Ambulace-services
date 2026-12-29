@@ -1,16 +1,41 @@
-# React + Vite
+# Munshi Ji Ambulance Service — Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React/Vite service-information website for an ambulance provider in Moradabad, with local images and a service presentation interface.
 
-Currently, two official plugins are available:
+## Project structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- `index.html` — Page entry point
+- `public/` — Static assets
+- `src/` — Application source
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Install Node.js and npm. Use the repository's existing lockfiles and configure any required services before starting.
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/sumitkshatrya/Ambulace-services.git
+cd Ambulace-services
+```
+### Application
+
+
+```bash
+npm install
+npm run dev
+```
+Available checks: `npm run build`, `npm run lint`, `npm run preview`.
+
+## Technology
+
+`react` · `vite` · `tailwindcss`
+
+## Verification
+
+Check responsive layout, service information and contact navigation. Verify contact details and availability with the service owner before publishing changes.
+
+The commands above are defined by the repository. Build and runtime results should be checked in the target environment before deployment.
+
+## Maintenance
+
+Keep changes focused, document configuration requirements, and follow the [commit and review conventions](https://github.com/sumitkshatrya/sumitkshatrya/blob/main/CONTRIBUTING.md). Report reproducible bugs through the repository's issue tracker without including credentials or personal data.
